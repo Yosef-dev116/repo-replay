@@ -120,6 +120,8 @@ To host the viewer under a sub-path, such as GitHub Pages, build with
   100,000 commits and 30,000 files takes about 9 seconds and 1.2 GB of memory and makes a
   165 MB file. The CLI warns above 50 MB and suggests a `--max-months` value. Above about
   500 MB it stops and asks for fewer frames. A large monorepo needs a more compact data format.
+- Rejected: a commit-count chart, and treating a rename as a delete plus an add. A rename
+  keeps the file id, so the tile moves instead of disappearing.
 
 ## License
 
